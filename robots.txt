@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# После включения GitHub Pages и заполнения siteUrl в config.js можно добавить:
+# Sitemap: https://YOUR_USERNAME.github.io/YOUR_REPOSITORY/sitemap.xml
